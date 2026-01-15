@@ -1,0 +1,88 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Matte Lipstick - Ruby Red",
+      "price": 24.99,
+      "image": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=400",
+      "category": "lipstick",
+      "description": "Long-lasting matte finish lipstick with vibrant color payoff",
+      "inStock": true
+    },
+    {
+      "id": 2,
+      "name": "Hydrating Foundation",
+      "price": 34.99,
+      "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400",
+      "category": "foundation",
+      "description": "Lightweight foundation with 24-hour hydration and buildable coverage",
+      "inStock": true
+    },
+    {
+      "id": 3,
+      "name": "Professional Eyeshadow Palette",
+      "price": 45.99,
+      "image": "https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?w=400",
+      "category": "eyes",
+      "description": "12-color professional eyeshadow palette with matte and shimmer finishes",
+      "inStock": true
+    },
+    {
+      "id": 4,
+      "name": "Volume Boost Mascara",
+      "price": 19.99,
+      "image": "https://images.unsplash.com/photo-1590159980380-1c75a8e5b8c9?w=400",
+      "category": "eyes",
+      "description": "Volumizing mascara for dramatic lashes without clumping",
+      "inStock": true
+    },
+    {
+      "id": 5,
+      "name": "Liquid Eyeliner - Black",
+      "price": 16.99,
+      "image": "https://images.unsplash.com/photo-1629196893364-78e56303b13b?w=400",
+      "category": "eyes",
+      "description": "Precision liquid eyeliner with intense black pigment",
+      "inStock": true
+    },
+    {
+      "id": 6,
+      "name": "Blush Duo Palette",
+      "price": 28.99,
+      "image": "https://images.unsplash.com/photo-1571781926291-4774740e79a2?w=400",
+      "category": "face",
+      "description": "Dual blush palette with matte and shimmer options",
+      "inStock": true
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "email": "user@example.com",
+      "password": "password",
+      "name": "John Doe"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "lipstick",
+      "displayName": "Lipstick"
+    },
+    {
+      "id": 2,
+      "name": "foundation",
+      "displayName": "Foundation"
+    },
+    {
+      "id": 3,
+      "name": "eyes",
+      "displayName": "Eye Makeup"
+    },
+    {
+      "id": 4,
+      "name": "face",
+      "displayName": "Face Makeup"
+    }
+  ]
+} 
